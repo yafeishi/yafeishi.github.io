@@ -202,7 +202,17 @@ export function HomeView({ lang }: { lang: Lang }) {
             </div>
             <div className="work-list">
               {/* content-publisher:latest-notes:start */}
-              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6Im1hYy13b3JrYnVkZHkiLCJkYXRlIjoiMjAyNi0xMC0yOSIsInRpdGxlIjoi5omL5py66YGl5o6nIE1hY++8mldvcmtCdWRkeSDov5znqIvlt7LpgJoiLCJzdW1tYXJ5Ijoi5LuK5aSp5oqKIFdvcmtCdWRkeSDov5znqIvpgaXmjqfot5HpgJrkuobvvJrmiYvmnLrlkIzotKblj7fov57kuIrvvIzog73lrp7ml7bnnIvmoYzpnaLvvIzkuZ/og73pgaXmjqfplK7pvKDjgIIiLCJraWNrZXIiOiJXb3JrQnVkZHkifV0= */}
+              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6ImNoYXRncHQtZG90IiwiZGF0ZSI6IjIwMjYtMTItMDUiLCJ0aXRsZSI6IkNoYXRHUFQgRG90IOS6keeUteiEkeWunua1i++8muiDvei3keS7gOS5iO+8nyIsInN1bW1hcnkiOiLmiJHorqkgQ2hhdEdQVCBEb3Qg5Zyo5a6D6Ieq5bex55qE5LqR55S16ISR5LiK6LeR5LqG5LiA6L2u55+t5rWL44CC6IO95LiN6IO95YaZ5Luj56CB5Y+q5piv56ys5LiA6Zeu77yM5oiR5pu05oOz55+l6YGT77ya5ou/5p2l57yW6K+R44CB6LeR5Y2V5rWL44CB5aSN546w5pWw5o2u5bqT6KGM5Li677yM5aSf5LiN5aSf55So77yfIiwia2lja2VyIjoi56yU6K6wIn0seyJzbHVnIjoibWFjLXdvcmtidWRkeSIsImRhdGUiOiIyMDI2LTEwLTI5IiwidGl0bGUiOiLmiYvmnLrpgaXmjqcgTWFj77yaV29ya0J1ZGR5IOi/nOeoi+W3sumAmiIsInN1bW1hcnkiOiLku4rlpKnmioogV29ya0J1ZGR5IOi/nOeoi+mBpeaOp+i3kemAmuS6hu+8muaJi+acuuWQjOi0puWPt+i/nuS4iu+8jOiDveWunuaXtueci+ahjOmdou+8jOS5n+iDvemBpeaOp+mUrum8oOOAgiIsImtpY2tlciI6IldvcmtCdWRkeSJ9XQ== */}
+              <article className="work-item" data-publisher-slug="chatgpt-dot">
+                <p className="work-year">{"2026-12"}</p>
+                <div>
+                  <h3>
+                    <Link href="/notes/chatgpt-dot">{"ChatGPT Dot 云电脑实测：能跑什么？"}</Link>
+                  </h3>
+                  <p>{"我让 ChatGPT Dot 在它自己的云电脑上跑了一轮短测。能不能写代码只是第一问，我更想知道：拿来编译、跑单测、复现数据库行为，够不够用？"}</p>
+                </div>
+                <p className="work-tag">{"笔记"}</p>
+              </article>
               <article className="work-item" data-publisher-slug="mac-workbuddy">
                 <p className="work-year">{"2026-10"}</p>
                 <div>
@@ -214,6 +224,7 @@ export function HomeView({ lang }: { lang: Lang }) {
                 <p className="work-tag">{"WorkBuddy"}</p>
               </article>
               {/* content-publisher:latest-notes:end */}
+
 
               <article className="work-item">
                 <p className="work-year">2026-10</p>
