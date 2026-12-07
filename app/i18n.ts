@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export type Lang = "zh" | "en";
 
-export type PagePath = "/" | "/about" | "/work" | "/books";
+export type PagePath = "/" | "/about" | "/work" | "/projects" | "/books";
 
 export const SITE_URL = "https://danghb.cn";
 
@@ -50,7 +50,7 @@ export function pageMetadata(
 
 export const ui = {
   zh: {
-    nav: { "/": "首页", "/about": "关于", "/work": "实践", "/books": "书单" } as Record<PagePath, string>,
+    nav: { "/": "首页", "/about": "关于", "/work": "实践", "/projects": "项目", "/books": "书单" } as Record<PagePath, string>,
     navLabel: "主导航",
     skip: "跳到正文",
     themeGroup: "主页风格",
@@ -61,7 +61,7 @@ export const ui = {
     footerMotto: "夜航 / Night Voyage",
   },
   en: {
-    nav: { "/": "Home", "/about": "About", "/work": "Work", "/books": "Books" } as Record<PagePath, string>,
+    nav: { "/": "Home", "/about": "About", "/work": "Work", "/projects": "Projects", "/books": "Books" } as Record<PagePath, string>,
     navLabel: "Main navigation",
     skip: "Skip to content",
     themeGroup: "Site style",

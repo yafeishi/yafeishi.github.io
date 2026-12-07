@@ -1142,3 +1142,251 @@ img {
     transform: none;
   }
 }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+#notes {
+  scroll-margin-top: 112px;
+}
+
+.project-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 28px;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--paper-dim);
+  font-size: 0.92rem;
+}
+
+.project-stats b {
+  margin-right: 4px;
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.project-catalog {
+  padding: 8px 0 88px;
+}
+
+.project-filters {
+  margin-bottom: 40px;
+}
+
+.project-chip-n {
+  margin-left: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-group + .project-group {
+  margin-top: 64px;
+}
+
+.project-group-h {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.project-group-h h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
+.project-group-n {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  color: var(--paper-dim);
+}
+
+.project-group-note {
+  max-width: 46em;
+  margin-bottom: 6px;
+  color: var(--paper-dim);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.project-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.4fr) 11.5rem;
+  grid-template-areas: "title body side";
+  column-gap: 28px;
+  row-gap: 4px;
+  align-items: start;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.project-row.is-plain {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.4fr);
+  grid-template-areas: "title body";
+}
+
+.project-list .project-row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.project-title {
+  grid-area: title;
+}
+
+.project-title h3 {
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.project-title h3 a:hover {
+  color: var(--gold);
+}
+
+.project-tag {
+  display: block;
+  margin-top: 4px;
+  color: var(--paper-dim);
+  font-size: 0.78rem;
+}
+
+.project-body {
+  grid-area: body;
+}
+
+.project-body > p,
+.project-detail p {
+  color: var(--paper-dim);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.project-side {
+  grid-area: side;
+  padding-top: 4px;
+  text-align: right;
+}
+
+.project-out {
+  color: var(--paper-dim);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.project-out:hover {
+  color: var(--gold);
+}
+
+.project-arrow {
+  margin-left: 0.35em;
+}
+
+.project-detail {
+  margin-top: 6px;
+}
+
+.project-detail summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  list-style: none;
+}
+
+.project-detail summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-detail summary::before {
+  content: "+";
+  margin-right: 6px;
+}
+
+.project-detail[open] summary::before {
+  content: "–";
+}
+
+.project-detail summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.project-detail p {
+  max-width: 42em;
+  margin-top: 2px;
+}
+
+@media (max-width: 1080px) {
+  .project-row {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr) auto;
+    column-gap: 20px;
+  }
+}
+
+@media (max-width: 860px) {
+  .project-catalog {
+    padding-bottom: 56px;
+  }
+
+  .project-filters {
+    margin: 0 0 28px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .project-group + .project-group {
+    margin-top: 48px;
+  }
+
+  .project-row,
+  .project-row.is-plain {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "title side"
+      "body body";
+    column-gap: 16px;
+    row-gap: 6px;
+    padding: 18px 0;
+  }
+
+  .project-row.is-plain {
+    grid-template-areas:
+      "title title"
+      "body body";
+  }
+
+  .project-title h3 {
+    font-size: 1.12rem;
+  }
+
+  .project-side {
+    padding-top: 2px;
+  }
+
+  .project-out {
+    white-space: normal;
+  }
+}
