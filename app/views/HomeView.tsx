@@ -195,7 +195,7 @@ export function HomeView({ lang }: { lang: Lang }) {
         </section>
 
         {lang === "zh" && (
-          <section className="shell section">
+          <section className="shell section" id="notes">
             <div className="section-head">
               <h2>最新文章</h2>
               <p className="section-note">调研与实践笔记。</p>

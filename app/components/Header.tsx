@@ -3,7 +3,7 @@ import { localePath, ui, type Lang, type PagePath } from "../i18n";
 import { LangSwitch } from "./LangSwitch";
 import { ThemeSwitch } from "./ThemeSwitch";
 
-const paths: PagePath[] = ["/", "/about", "/work", "/books"];
+const paths: PagePath[] = ["/", "/about", "/work", "/projects", "/books"];
 
 export function Header({ lang, current }: { lang: Lang; current: PagePath }) {
   const t = ui[lang];
