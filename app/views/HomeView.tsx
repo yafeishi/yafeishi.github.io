@@ -202,7 +202,17 @@ export function HomeView({ lang }: { lang: Lang }) {
             </div>
             <div className="work-list">
               {/* content-publisher:latest-notes:start */}
-              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6ImNoYXRncHQtZG90IiwiZGF0ZSI6IjIwMjYtMTItMDUiLCJ0aXRsZSI6IkNoYXRHUFQgRG90IOS6keeUteiEkeWunua1i++8muiDvei3keS7gOS5iO+8nyIsInN1bW1hcnkiOiLmiJHorqkgQ2hhdEdQVCBEb3Qg5Zyo5a6D6Ieq5bex55qE5LqR55S16ISR5LiK6LeR5LqG5LiA6L2u55+t5rWL44CC6IO95LiN6IO95YaZ5Luj56CB5Y+q5piv56ys5LiA6Zeu77yM5oiR5pu05oOz55+l6YGT77ya5ou/5p2l57yW6K+R44CB6LeR5Y2V5rWL44CB5aSN546w5pWw5o2u5bqT6KGM5Li677yM5aSf5LiN5aSf55So77yfIiwia2lja2VyIjoi56yU6K6wIn0seyJzbHVnIjoibWFjLXdvcmtidWRkeSIsImRhdGUiOiIyMDI2LTEwLTI5IiwidGl0bGUiOiLmiYvmnLrpgaXmjqcgTWFj77yaV29ya0J1ZGR5IOi/nOeoi+W3sumAmiIsInN1bW1hcnkiOiLku4rlpKnmioogV29ya0J1ZGR5IOi/nOeoi+mBpeaOp+i3kemAmuS6hu+8muaJi+acuuWQjOi0puWPt+i/nuS4iu+8jOiDveWunuaXtueci+ahjOmdou+8jOS5n+iDvemBpeaOp+mUrum8oOOAgiIsImtpY2tlciI6IldvcmtCdWRkeSJ9XQ== */}
+              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6Imhlcm1lcy0xLTAiLCJkYXRlIjoiMjAyNi0xMi0xMCIsInRpdGxlIjoi5LuK5pma5oqK5a626YeM55qEIEhlcm1lcyDljYfliLDkuoYgMS4wIiwic3VtbWFyeSI6IuS7iuaZmuWcqOWutumHjCBNYWMgTWluaSDkuIrvvIzmioogSGVybWVzIOS7jiB2MC4yMy42IOWNh+WIsOS6hiB2MS4wLjDjgIIyMjo1MyDlvIDlp4vvvIzlhYjlgZrkuoblpIfku73vvIzlpIfku73mlofku7YgNjUxTeOAguS4remXtOWug+WcqOetiSB0ZWFtbGVhZCDnmoTkuIDmnaHigKYiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJjaGF0Z3B0LWRvdCIsImRhdGUiOiIyMDI2LTEyLTA1IiwidGl0bGUiOiJDaGF0R1BUIERvdCDkupHnlLXohJHlrp7mtYvvvJrog73ot5Hku4DkuYjvvJ8iLCJzdW1tYXJ5Ijoi5oiR6K6pIENoYXRHUFQgRG90IOWcqOWug+iHquW3seeahOS6keeUteiEkeS4iui3keS6huS4gOi9ruefrea1i+OAguiDveS4jeiDveWGmeS7o+eggeWPquaYr+esrOS4gOmXru+8jOaIkeabtOaDs+efpemBk++8muaLv+adpee8luivkeOAgei3keWNlea1i+OAgeWkjeeOsOaVsOaNruW6k+ihjOS4uu+8jOWkn+S4jeWkn+eUqO+8nyIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6Im1hYy13b3JrYnVkZHkiLCJkYXRlIjoiMjAyNi0xMC0yOSIsInRpdGxlIjoi5omL5py66YGl5o6nIE1hY++8mldvcmtCdWRkeSDov5znqIvlt7LpgJoiLCJzdW1tYXJ5Ijoi5LuK5aSp5oqKIFdvcmtCdWRkeSDov5znqIvpgaXmjqfot5HpgJrkuobvvJrmiYvmnLrlkIzotKblj7fov57kuIrvvIzog73lrp7ml7bnnIvmoYzpnaLvvIzkuZ/og73pgaXmjqfplK7pvKDjgIIiLCJraWNrZXIiOiJXb3JrQnVkZHkifV0= */}
+              <article className="work-item" data-publisher-slug="hermes-1-0">
+                <p className="work-year">{"2026-12"}</p>
+                <div>
+                  <h3>
+                    <Link href="/notes/hermes-1-0">{"今晚把家里的 Hermes 升到了 1.0"}</Link>
+                  </h3>
+                  <p>{"今晚在家里 Mac Mini 上，把 Hermes 从 v0.23.6 升到了 v1.0.0。22:53 开始，先做了备份，备份文件 651M。中间它在等 teamlead 的一条…"}</p>
+                </div>
+                <p className="work-tag">{"笔记"}</p>
+              </article>
               <article className="work-item" data-publisher-slug="chatgpt-dot">
                 <p className="work-year">{"2026-12"}</p>
                 <div>
@@ -224,6 +234,7 @@ export function HomeView({ lang }: { lang: Lang }) {
                 <p className="work-tag">{"WorkBuddy"}</p>
               </article>
               {/* content-publisher:latest-notes:end */}
+
 
 
               <article className="work-item">
