@@ -202,7 +202,17 @@ export function HomeView({ lang }: { lang: Lang }) {
             </div>
             <div className="work-list">
               {/* content-publisher:latest-notes:start */}
-              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6Imhlcm1lcy0xLTAiLCJkYXRlIjoiMjAyNi0xMi0xMCIsInRpdGxlIjoi5LuK5pma5oqK5a626YeM55qEIEhlcm1lcyDljYfliLDkuoYgMS4wIiwic3VtbWFyeSI6IuS7iuaZmuWcqOWutumHjCBNYWMgTWluaSDkuIrvvIzmioogSGVybWVzIOS7jiB2MC4yMy42IOWNh+WIsOS6hiB2MS4wLjDjgIIyMjo1MyDlvIDlp4vvvIzlhYjlgZrkuoblpIfku73vvIzlpIfku73mlofku7YgNjUxTeOAguS4remXtOWug+WcqOetiSB0ZWFtbGVhZCDnmoTkuIDmnaHigKYiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJjaGF0Z3B0LWRvdCIsImRhdGUiOiIyMDI2LTEyLTA1IiwidGl0bGUiOiJDaGF0R1BUIERvdCDkupHnlLXohJHlrp7mtYvvvJrog73ot5Hku4DkuYjvvJ8iLCJzdW1tYXJ5Ijoi5oiR6K6pIENoYXRHUFQgRG90IOWcqOWug+iHquW3seeahOS6keeUteiEkeS4iui3keS6huS4gOi9ruefrea1i+OAguiDveS4jeiDveWGmeS7o+eggeWPquaYr+esrOS4gOmXru+8jOaIkeabtOaDs+efpemBk++8muaLv+adpee8luivkeOAgei3keWNlea1i+OAgeWkjeeOsOaVsOaNruW6k+ihjOS4uu+8jOWkn+S4jeWkn+eUqO+8nyIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6Im1hYy13b3JrYnVkZHkiLCJkYXRlIjoiMjAyNi0xMC0yOSIsInRpdGxlIjoi5omL5py66YGl5o6nIE1hY++8mldvcmtCdWRkeSDov5znqIvlt7LpgJoiLCJzdW1tYXJ5Ijoi5LuK5aSp5oqKIFdvcmtCdWRkeSDov5znqIvpgaXmjqfot5HpgJrkuobvvJrmiYvmnLrlkIzotKblj7fov57kuIrvvIzog73lrp7ml7bnnIvmoYzpnaLvvIzkuZ/og73pgaXmjqfplK7pvKDjgIIiLCJraWNrZXIiOiJXb3JrQnVkZHkifV0= */}
+              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6ImVnby1saXRlLWRhaWx5IiwiZGF0ZSI6IjIwMjYtMTItMTAiLCJ0aXRsZSI6IkVnbyBMaXRlIOeUqOi1t+adpe+8jOWFtuWunuaMuuaWueS+vyIsInN1bW1hcnkiOiLlrrbph4wgTWFjIE1pbmkg5LiK5LiA55u05byA552AIEVnbyBMaXRl44CC5Lik5Liq5oqW6Z+z5Y+35ZCE55So5LiA5LiqIHByb2ZpbGUg5ZCM5pe255m7552A77yMYWdlbnQg5Lmf6IO95o6l552A55So5bey57uP55m75aW955qE54q25oCB44CCIiwia2lja2VyIjoi56yU6K6wIn0seyJzbHVnIjoiaGVybWVzLTEtMCIsImRhdGUiOiIyMDI2LTEyLTEwIiwidGl0bGUiOiLku4rmmZrmiorlrrbph4znmoQgSGVybWVzIOWNh+WIsOS6hiAxLjAiLCJzdW1tYXJ5Ijoi5LuK5pma5Zyo5a626YeMIE1hYyBNaW5pIOS4iu+8jOaKiiBIZXJtZXMg5LuOIHYwLjIzLjYg5Y2H5Yiw5LqGIHYxLjAuMOOAgjIyOjUzIOW8gOWni++8jOWFiOWBmuS6huWkh+S7ve+8jOWkh+S7veaWh+S7tiA2NTFN44CC5Lit6Ze05a6D5Zyo562JIHRlYW1sZWFkIOeahOS4gOadoeKApiIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6ImNoYXRncHQtZG90IiwiZGF0ZSI6IjIwMjYtMTItMDUiLCJ0aXRsZSI6IkNoYXRHUFQgRG90IOS6keeUteiEkeWunua1i++8muiDvei3keS7gOS5iO+8nyIsInN1bW1hcnkiOiLmiJHorqkgQ2hhdEdQVCBEb3Qg5Zyo5a6D6Ieq5bex55qE5LqR55S16ISR5LiK6LeR5LqG5LiA6L2u55+t5rWL44CC6IO95LiN6IO95YaZ5Luj56CB5Y+q5piv56ys5LiA6Zeu77yM5oiR5pu05oOz55+l6YGT77ya5ou/5p2l57yW6K+R44CB6LeR5Y2V5rWL44CB5aSN546w5pWw5o2u5bqT6KGM5Li677yM5aSf5LiN5aSf55So77yfIiwia2lja2VyIjoi56yU6K6wIn1d */}
+              <article className="work-item" data-publisher-slug="ego-lite-daily">
+                <p className="work-year">{"2026-12"}</p>
+                <div>
+                  <h3>
+                    <Link href="/notes/ego-lite-daily">{"Ego Lite 用起来，其实挺方便"}</Link>
+                  </h3>
+                  <p>{"家里 Mac Mini 上一直开着 Ego Lite。两个抖音号各用一个 profile 同时登着，agent 也能接着用已经登好的状态。"}</p>
+                </div>
+                <p className="work-tag">{"笔记"}</p>
+              </article>
               <article className="work-item" data-publisher-slug="hermes-1-0">
                 <p className="work-year">{"2026-12"}</p>
                 <div>
@@ -222,16 +232,6 @@ export function HomeView({ lang }: { lang: Lang }) {
                   <p>{"我让 ChatGPT Dot 在它自己的云电脑上跑了一轮短测。能不能写代码只是第一问，我更想知道：拿来编译、跑单测、复现数据库行为，够不够用？"}</p>
                 </div>
                 <p className="work-tag">{"笔记"}</p>
-              </article>
-              <article className="work-item" data-publisher-slug="mac-workbuddy">
-                <p className="work-year">{"2026-10"}</p>
-                <div>
-                  <h3>
-                    <Link href="/notes/mac-workbuddy">{"手机遥控 Mac：WorkBuddy 远程已通"}</Link>
-                  </h3>
-                  <p>{"今天把 WorkBuddy 远程遥控跑通了：手机同账号连上，能实时看桌面，也能遥控键鼠。"}</p>
-                </div>
-                <p className="work-tag">{"WorkBuddy"}</p>
               </article>
               {/* content-publisher:latest-notes:end */}
 
