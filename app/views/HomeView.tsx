@@ -120,7 +120,17 @@ export function HomeView({ lang }: { lang: Lang }) {
             </div>
             <div className={styles.articles}>
               {/* content-publisher:latest-notes:start */}
-              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6ImVnby1saXRlLWRhaWx5IiwiZGF0ZSI6IjIwMjYtMTItMTAiLCJ0aXRsZSI6IkVnbyBMaXRlIOeUqOi1t+adpe+8jOWFtuWunuaMuuaWueS+vyIsInN1bW1hcnkiOiLlrrbph4wgTWFjIE1pbmkg5LiK5LiA55u05byA552AIEVnbyBMaXRl44CC5Lik5Liq5oqW6Z+z5Y+35ZCE55So5LiA5LiqIHByb2ZpbGUg5ZCM5pe255m7552A77yMYWdlbnQg5Lmf6IO95o6l552A55So5bey57uP55m75aW955qE54q25oCB44CCIiwia2lja2VyIjoi56yU6K6wIn0seyJzbHVnIjoiaGVybWVzLTEtMCIsImRhdGUiOiIyMDI2LTEyLTEwIiwidGl0bGUiOiLku4rmmZrmiorlrrbph4znmoQgSGVybWVzIOWNh+WIsOS6hiAxLjAiLCJzdW1tYXJ5Ijoi5LuK5pma5Zyo5a626YeMIE1hYyBNaW5pIOS4iu+8jOaKiiBIZXJtZXMg5LuOIHYwLjIzLjYg5Y2H5Yiw5LqGIHYxLjAuMOOAgjIyOjUzIOW8gOWni++8jOWFiOWBmuS6huWkh+S7ve+8jOWkh+S7veaWh+S7tiA2NTFN44CC5Lit6Ze05a6D5Zyo562JIHRlYW1sZWFkIOeahOS4gOadoeKApiIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6ImNoYXRncHQtZG90IiwiZGF0ZSI6IjIwMjYtMTItMDUiLCJ0aXRsZSI6IkNoYXRHUFQgRG90IOS6keeUteiEkeWunua1i++8muiDvei3keS7gOS5iO+8nyIsInN1bW1hcnkiOiLmiJHorqkgQ2hhdEdQVCBEb3Qg5Zyo5a6D6Ieq5bex55qE5LqR55S16ISR5LiK6LeR5LqG5LiA6L2u55+t5rWL44CC6IO95LiN6IO95YaZ5Luj56CB5Y+q5piv56ys5LiA6Zeu77yM5oiR5pu05oOz55+l6YGT77ya5ou/5p2l57yW6K+R44CB6LeR5Y2V5rWL44CB5aSN546w5pWw5o2u5bqT6KGM5Li677yM5aSf5LiN5aSf55So77yfIiwia2lja2VyIjoi56yU6K6wIn1d */}
+              {/* content-publisher:latest-notes-data:W3sic2x1ZyI6IndvcmtidWRkeS1hY2FkZW15IiwiZGF0ZSI6IjIwMjYtMTItMTQiLCJ0aXRsZSI6IldvcmtCdWRkeSDlrpjmlrnor77nqIvpg73mnInllaUiLCJzdW1tYXJ5IjoiV29ya0J1ZGR5IOWumOaWueWtpuS5oOS4reW/gyBCdWRkeSDlrabpmaLvvIzjgIzlhajpg6jlrabkuaDotYTmupDjgI3ph4zkuIDlhbEgMzIzIOadoe+8jOWumOaWueeyvumAieaYr+OAjFdvcmtCdWRkeSDlhaXpl6jnrKzkuIDor77jgI3jgIIiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJlZ28tbGl0ZS1kYWlseSIsImRhdGUiOiIyMDI2LTEyLTEwIiwidGl0bGUiOiJFZ28gTGl0ZSDnlKjotbfmnaXvvIzlhbblrp7mjLrmlrnkvr8iLCJzdW1tYXJ5Ijoi5a626YeMIE1hYyBNaW5pIOS4iuS4gOebtOW8gOedgCBFZ28gTGl0ZeOAguS4pOS4quaKlumfs+WPt+WQhOeUqOS4gOS4qiBwcm9maWxlIOWQjOaXtueZu+edgO+8jGFnZW50IOS5n+iDveaOpeedgOeUqOW3sue7j+eZu+WlveeahOeKtuaAgeOAgiIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6Imhlcm1lcy0xLTAiLCJkYXRlIjoiMjAyNi0xMi0xMCIsInRpdGxlIjoi5LuK5pma5oqK5a626YeM55qEIEhlcm1lcyDljYfliLDkuoYgMS4wIiwic3VtbWFyeSI6IuS7iuaZmuWcqOWutumHjCBNYWMgTWluaSDkuIrvvIzmioogSGVybWVzIOS7jiB2MC4yMy42IOWNh+WIsOS6hiB2MS4wLjDjgIIyMjo1MyDlvIDlp4vvvIzlhYjlgZrkuoblpIfku73vvIzlpIfku73mlofku7YgNjUxTeOAguS4remXtOWug+WcqOetiSB0ZWFtbGVhZCDnmoTkuIDmnaHigKYiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJjaGF0Z3B0LWRvdCIsImRhdGUiOiIyMDI2LTEyLTA1IiwidGl0bGUiOiJDaGF0R1BUIERvdCDkupHnlLXohJHlrp7mtYvvvJrog73ot5Hku4DkuYjvvJ8iLCJzdW1tYXJ5Ijoi5oiR6K6pIENoYXRHUFQgRG90IOWcqOWug+iHquW3seeahOS6keeUteiEkeS4iui3keS6huS4gOi9ruefrea1i+OAguiDveS4jeiDveWGmeS7o+eggeWPquaYr+esrOS4gOmXru+8jOaIkeabtOaDs+efpemBk++8muaLv+adpee8luivkeOAgei3keWNlea1i+OAgeWkjeeOsOaVsOaNruW6k+ihjOS4uu+8jOWkn+S4jeWkn+eUqO+8nyIsImtpY2tlciI6IueslOiusCJ9XQ== */}
+              <article className="work-item" data-publisher-slug="workbuddy-academy">
+                <p className="work-year">{"2026-12"}</p>
+                <div>
+                  <h3>
+                    <Link href="/notes/workbuddy-academy">{"WorkBuddy 官方课程都有啥"}</Link>
+                  </h3>
+                  <p>{"WorkBuddy 官方学习中心 Buddy 学院，「全部学习资源」里一共 323 条，官方精选是「WorkBuddy 入门第一课」。"}</p>
+                </div>
+                <p className="work-tag">{"笔记"}</p>
+              </article>
               <article className="work-item" data-publisher-slug="ego-lite-daily">
                 <p className="work-year">{"2026-12"}</p>
                 <div>
@@ -152,6 +162,7 @@ export function HomeView({ lang }: { lang: Lang }) {
                 <p className="work-tag">{"笔记"}</p>
               </article>
               {/* content-publisher:latest-notes:end */}
+
             </div>
             <details className={styles.archive}>
               <summary>往期文章</summary>
