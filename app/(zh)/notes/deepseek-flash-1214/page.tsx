@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const CREDIT = "Hobson 小党贴图 · 2026-12-14";
 
 const cards = [
-  ["01-封面.png", "封面：DeepSeek 今天更新了 Flash"],
+  ["01-cover.png", "封面：DeepSeek 今天更新了 Flash"],
   ["02-这次换了什么.png", "这次换了什么"],
   ["03-测试分数.png", "测试分数"],
   ["04-耗时.png", "耗时"],
