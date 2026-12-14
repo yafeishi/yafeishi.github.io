@@ -37,10 +37,25 @@ export const projectGroups: ProjectGroup[] = [
     id: "oss",
     title: { zh: "开源", en: "Open source" },
     note: {
-      zh: `公开在 GitHub 的仓库。★ 后面的数字是 ${GITHUB_STARS_AS_OF} 从 GitHub API 读到的星标。`,
-      en: `Public GitHub repositories. The number after ★ is the star count from the GitHub API on ${GITHUB_STARS_AS_OF}.`,
+      zh: `公开在 GitHub 的仓库。★ 后的数字是 ${GITHUB_STARS_AS_OF} 或项目收录当日从 GitHub API 获取的星标。`,
+      en: `Public GitHub repositories. Star counts come from the GitHub API on ${GITHUB_STARS_AS_OF} or the date the project was added.`,
     },
     items: [
+      {
+        kind: "oss",
+        name: "专注提示",
+        nameEn: "Focus Banner",
+        href: "https://github.com/yafeishi/focus-banner",
+        stars: 0,
+        summary: {
+          zh: "macOS 菜单栏工具，把正在做的事和已经用掉的时间显示在屏幕上。",
+          en: "A macOS menu bar app that keeps your current tasks and elapsed time visible on screen.",
+        },
+        detail: {
+          zh: "支持并行计时、逐项完成和本地用时记录。提示条可直接拖动并调节透明度。",
+          en: "Track and finish tasks independently, then review their durations locally. Drag the banner to reposition it or adjust its opacity.",
+        },
+      },
       {
         kind: "oss",
         name: "ai-time-guard",
