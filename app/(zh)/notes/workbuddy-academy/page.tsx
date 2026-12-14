@@ -72,11 +72,16 @@ export default function Page() {
           </div>
           <div className="prose">
             {paragraphs.map((text) => (
-              <p key={text.slice(0, 12)}>{text}</p>
+              <p key={text.slice(0, 12)}>
+                {text}
+                {text.startsWith("这几页上我没看到课程价格") && (
+                  <>
+                    <br />
+                    入口：<a href="https://www.workbuddy.cn/academy" target="_blank" rel="noopener noreferrer">https://www.workbuddy.cn/academy</a>
+                  </>
+                )}
+              </p>
             ))}
-            <p>
-              入口：<a href="https://www.workbuddy.cn/academy" target="_blank" rel="noopener noreferrer">WorkBuddy 学院</a>
-            </p>
           </div>
           <p className="source-line">{CREDIT}</p>
         </section>
