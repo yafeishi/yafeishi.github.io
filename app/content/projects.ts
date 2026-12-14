@@ -52,8 +52,8 @@ export const projectGroups: ProjectGroup[] = [
           en: "A macOS menu bar app that keeps your current tasks and elapsed time visible on screen.",
         },
         detail: {
-          zh: "支持并行计时、逐项完成和本地用时记录。提示条可直接拖动并调节透明度。",
-          en: "Track and finish tasks independently, then review their durations locally. Drag the banner to reposition it or adjust its opacity.",
+          zh: "每项独立计时，可单独或全部暂停和继续。完成用时保存在本机，提示条可直接拖动位置和调节不透明度。",
+          en: "Pause and resume timers individually or together, and review completed durations on your Mac. Drag the banner to reposition it and use the opacity slider to adjust its visibility.",
         },
       },
       {
