@@ -13,7 +13,6 @@ export type PublicProject = {
   name: string;
   href: string;
   language: string;
-  stars: number;
   pushedAt: string;
   tag: string;
   summary: { zh: string; en: string };
@@ -24,7 +23,6 @@ export const publicProjects: PublicProject[] = [
     name: "ai-time-guard",
     href: "https://github.com/yafeishi/ai-time-guard",
     language: "Python",
-    stars: 0,
     pushedAt: "2026-10-08",
     tag: "macOS / Python",
     summary: {
@@ -36,7 +34,6 @@ export const publicProjects: PublicProject[] = [
     name: "video-maker",
     href: "https://github.com/yafeishi/video-maker",
     language: "JavaScript",
-    stars: 0,
     pushedAt: "2026-10-02",
     tag: "Video / Node.js",
     summary: {
@@ -48,7 +45,6 @@ export const publicProjects: PublicProject[] = [
     name: "herdr-session-history",
     href: "https://github.com/yafeishi/herdr-session-history",
     language: "Python",
-    stars: 0,
     pushedAt: "2026-09-20",
     tag: "Herdr / Plugin",
     summary: {
@@ -60,7 +56,6 @@ export const publicProjects: PublicProject[] = [
     name: "content-publisher",
     href: "https://github.com/yafeishi/content-publisher",
     language: "TypeScript",
-    stars: 0,
     pushedAt: "2026-09-10",
     tag: "Next.js / AI",
     summary: {
@@ -72,7 +67,6 @@ export const publicProjects: PublicProject[] = [
     name: "taixin-monitor",
     href: "https://github.com/yafeishi/taixin-monitor",
     language: "Python",
-    stars: 0,
     pushedAt: "2026-09-10",
     tag: "Health Data / Python",
     summary: {
@@ -84,7 +78,6 @@ export const publicProjects: PublicProject[] = [
     name: "wecom-keepalive",
     href: "https://github.com/yafeishi/wecom-keepalive",
     language: "Swift",
-    stars: 0,
     pushedAt: "2026-09-10",
     tag: "macOS / Swift",
     summary: {
@@ -96,7 +89,6 @@ export const publicProjects: PublicProject[] = [
     name: "apple-tv-controller",
     href: "https://github.com/yafeishi/apple-tv-controller",
     language: "HTML",
-    stars: 0,
     pushedAt: "2026-09-10",
     tag: "macOS / Python",
     summary: {

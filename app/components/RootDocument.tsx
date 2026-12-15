@@ -5,6 +5,8 @@ import { Footer } from "./Footer";
 import { VisitBeacon } from "./VisitBeacon";
 import "../globals.css";
 import "../themes.css";
+import "../voyage.css";
+import "../notes.css";
 
 export const rootMetadata: Metadata = { metadataBase: new URL(SITE_URL) };
 

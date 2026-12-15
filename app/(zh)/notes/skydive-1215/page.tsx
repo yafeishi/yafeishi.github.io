@@ -38,6 +38,7 @@ export default function Page() {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
+          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">贴图笔记 · 2026-12-15</p>
           <div>
             <p className="kicker">OpenAI Skydive</p>
@@ -45,6 +46,7 @@ export default function Page() {
             <p className="lede">
               OpenAI 发布 Skydive：开口或打字，它看着桌面替你点、替你打字。反应速度默认档 17 倍，做完一个桌面任务快了 5 倍多。
             </p>
+            <a className="note-jump" href="#text">直达正文 ↓</a>
           </div>
         </section>
 
@@ -63,7 +65,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="shell section">
+        <section className="shell section" id="text">
           <div className="section-head">
             <h2>正文</h2>
             <Link className="btn ghost" href="/">返回主页</Link>

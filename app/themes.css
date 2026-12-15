@@ -1,4 +1,3 @@
-/* The original stylesheet remains the complete classic theme. */
 .header-actions {
   display: contents;
 }
@@ -64,7 +63,7 @@
 .lang-opt.is-current,
 .lang-sep { display: none; }
 
-:where(a, button):focus-visible {
+:where(a, button, summary):focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 4px;
 }
@@ -76,8 +75,9 @@ html[data-theme="glass"] {
   --paper: #182638;
   --paper-dim: #526174;
   --gold: #265eac;
-  --gold-soft: #2c61aa;
-  --cinnabar: #3164b6;
+  --button-text: white;
+  --mint: #147264;
+  --iris: #7250b7;
   --line: rgba(63, 89, 130, 0.14);
   --shadow: 0 16px 44px rgba(43, 70, 112, 0.08);
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
@@ -139,164 +139,17 @@ html[data-theme="glass"] .theme-switch button[aria-pressed="true"] {
   box-shadow: 0 2px 8px rgba(43, 73, 120, 0.12);
 }
 
-html[data-theme="glass"] .hero {
-  position: relative;
-  isolation: isolate;
-  display: block;
-  padding: 84px 0 80px;
-}
-
-/* A quiet, translucent lens gives the hero depth without a moving canvas. */
-html[data-theme="glass"] .hero::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-  width: 320px;
-  height: 360px;
-  right: 4px;
-  top: 106px;
-  transform: rotate(-22deg);
-  border-radius: 46% 54% 58% 42% / 42% 41% 59% 58%;
-  border: 1px solid rgba(255, 255, 255, 0.94);
-  background:
-    radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.98), transparent 45%),
-    radial-gradient(ellipse at 70% 84%, rgba(166, 182, 246, 0.43), transparent 56%),
-    linear-gradient(130deg, rgba(255, 255, 255, 0.55), rgba(172, 213, 246, 0.22) 40%, rgba(231, 221, 255, 0.52));
-  box-shadow: inset 8px 10px 22px rgba(255, 255, 255, 0.88), inset -10px -10px 30px rgba(144, 169, 218, 0.2), 24px 36px 70px rgba(76, 100, 164, 0.1);
-}
-
-html[data-theme="glass"] .hero-spine {
-  writing-mode: horizontal-tb;
-  font-size: 0.875rem;
-  letter-spacing: 0.18em;
-  margin-bottom: 28px;
-}
-html[data-theme="glass"] .kicker { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.13em; }
-html[data-theme="glass"] .hero h1 { font-size: clamp(4.5rem, 9vw, 7.25rem); font-weight: 650; line-height: 1.04; letter-spacing: -0.07em; }
-html[data-theme="glass"] .hero h1 em { font-style: normal; color: var(--paper); }
-html[data-theme="glass"] .lede { max-width: 670px; font-size: 1.0625rem; line-height: 1.95; margin-top: 24px; }
-html[data-theme="glass"] .hero-meta { font-size: 0.8125rem; gap: 10px 20px; margin-top: 28px; }
-html[data-theme="glass"] .hero-meta :is(span, a) { padding: 6px 12px; background: rgba(255, 255, 255, 0.55); border: 1px solid rgba(255, 255, 255, 0.85); border-radius: 999px; }
-
-html[data-theme="glass"] .section { padding: 64px 0; }
-html[data-theme="glass"] .section-head { margin-bottom: 28px; }
-html[data-theme="glass"] .section h2 { font-size: clamp(1.8rem, 3vw, 2.35rem); font-weight: 600; letter-spacing: -0.035em; }
-html[data-theme="glass"] .section-note { font-size: 0.9375rem; line-height: 1.8; }
-html[data-theme="glass"] .page-intro { padding: 64px 0 12px; }
-html[data-theme="glass"] .page-intro h1 { font-weight: 650; letter-spacing: -0.04em; }
-
-html[data-theme="glass"] :is(.card, .note-item, .book-item, .contact-card, .work-item) {
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.94);
-  border-radius: 24px;
-  box-shadow: inset 0 1px 0 #fff, var(--shadow);
-}
-html[data-theme="glass"] :is(.card, .note-item, .book-item) { padding: 28px; }
-html[data-theme="glass"] .card-index { font-size: 0.8125rem; font-weight: 600; }
-html[data-theme="glass"] .card h3 { font-weight: 600; letter-spacing: -0.025em; }
-html[data-theme="glass"] .card p { line-height: 1.85; }
-html[data-theme="glass"] .work-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-html[data-theme="glass"] .work-item { grid-template-columns: 1fr; align-content: start; gap: 14px; padding: 28px; }
-html[data-theme="glass"] .work-item h3 { font-size: 1.375rem; font-weight: 600; overflow-wrap: anywhere; }
-html[data-theme="glass"] .work-item p { line-height: 1.8; }
-html[data-theme="glass"] .work-item :is(.work-year, .work-tag) { font-size: 0.8125rem; letter-spacing: 0.04em; }
-html[data-theme="glass"] .work-tag { width: fit-content; padding: 4px 10px; border-radius: 8px; background: rgba(222, 232, 248, 0.6); }
-html[data-theme="glass"] .note-item p { font-size: 1.0625rem; line-height: 1.9; }
-html[data-theme="glass"] .note-item cite { font-size: 0.8125rem; letter-spacing: 0.08em; }
-html[data-theme="glass"] .book-item h3 { font-weight: 600; }
-html[data-theme="glass"] .book-cat { font-size: 0.8125rem; letter-spacing: 0.08em; }
-
-html[data-theme="glass"] .btn {
-  min-height: 48px;
-  padding: 0 22px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  background: linear-gradient(145deg, #3979ce, #265da9);
-  color: #fff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 7px 16px rgba(40, 90, 163, 0.15);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: transform 180ms ease, box-shadow 180ms ease;
-}
-html[data-theme="glass"] .btn.ghost {
-  color: #265493;
-  background: rgba(255, 255, 255, 0.72);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
-  box-shadow: inset 0 1px 0 #fff, 0 5px 14px rgba(63, 87, 126, 0.07);
-}
-
-html[data-theme="glass"] .book-filters { gap: 8px; }
-html[data-theme="glass"] .book-filter {
-  min-height: 44px;
-  padding: 0 18px;
-  border-radius: 999px;
-  border-color: rgba(255, 255, 255, 0.9);
-  background: rgba(255, 255, 255, 0.68);
-  font-size: 0.875rem;
-  letter-spacing: 0;
-}
-html[data-theme="glass"] .book-filter.active {
-  background: #2b62ac;
-  border-color: #2b62ac;
-  color: #fff;
-  box-shadow: 0 4px 12px rgba(37, 83, 147, 0.15);
-}
-html[data-theme="glass"] .book-count { font-size: 0.8125rem; }
-html[data-theme="glass"] .book-group {
-  padding: 26px;
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 24px;
-  background: rgba(255, 255, 255, 0.66);
-}
-html[data-theme="glass"] .book-group h2 { font-weight: 600; margin-bottom: 16px; }
-html[data-theme="glass"] .book-row { padding: 22px 0; }
-html[data-theme="glass"] .book-row h3 { font-weight: 550; }
-html[data-theme="glass"] :is(.book-douban, .book-row-meta) { font-size: 0.8125rem; }
-html[data-theme="glass"] .book-row-note { line-height: 1.85; }
-html[data-theme="glass"] .timeline-item { padding: 26px 0; }
-html[data-theme="glass"] .timeline-year { font-size: 0.8125rem; }
-html[data-theme="glass"] .timeline-item h3 { font-weight: 550; }
-html[data-theme="glass"] .timeline-item p { line-height: 1.8; }
-html[data-theme="glass"] .prose { font-size: 1.0625rem; line-height: 1.95; }
-html[data-theme="glass"] .portrait { border-radius: 28px; border-color: #fff; box-shadow: var(--shadow); }
-html[data-theme="glass"] .portrait-caption { color: #fff; }
-html[data-theme="glass"] .portrait-meta { color: #e6ecf6; font-size: 0.8125rem; }
-html[data-theme="glass"] .contact-card { padding: 28px; }
-html[data-theme="glass"] .wechat-qr { border-radius: 12px; overflow: hidden; }
-html[data-theme="glass"] :is(.contact-mail, .contact-hint) { font-size: 0.875rem; }
-html[data-theme="glass"] .site-footer { font-size: 0.8125rem; letter-spacing: 0.02em; }
-
 @media (hover: hover) and (pointer: fine) {
   .theme-switch button:hover { background: rgba(150, 150, 150, 0.12); }
   .lang-switch:hover { border-color: var(--gold); color: var(--paper); }
   html[data-theme="glass"] .lang-switch:hover { background: rgba(255, 255, 255, 0.8); border-color: #fff; }
   html[data-theme="glass"] .nav a:hover { background: rgba(255, 255, 255, 0.65); color: #214f91; }
-  html[data-theme="glass"] :is(.card, .work-item:has(h3 a), .book-item):hover { border-color: #fff; box-shadow: 0 20px 44px rgba(43, 70, 112, 0.12); }
-  html[data-theme="glass"] .btn:hover { transform: translateY(-2px); box-shadow: 0 9px 20px rgba(40, 90, 163, 0.18); }
-}
-html[data-theme="glass"] .btn:active { transform: translateY(1px); }
-
-@media (max-width: 1100px) {
-  html[data-theme="glass"] .hero::after { width: 240px; height: 280px; top: 150px; opacity: 0.6; }
-  html[data-theme="glass"] .lede { max-width: 66%; }
 }
 
 @media (max-width: 860px) {
   .header-controls { gap: 12px; }
   .nav { gap: 18px; font-size: 0.875rem; }
   html[data-theme="glass"] .nav a { padding: 0 8px; }
-  html[data-theme="glass"] .hero { padding: 48px 0; }
-  html[data-theme="glass"] .hero::after { display: none; }
-  html[data-theme="glass"] .hero-spine { margin-bottom: 24px; }
-  html[data-theme="glass"] .hero h1 { font-size: clamp(3.8rem, 13vw, 6rem); }
-  html[data-theme="glass"] .lede { max-width: 100%; }
-  html[data-theme="glass"] .section { padding: 44px 0; }
-  html[data-theme="glass"] .work-list { grid-template-columns: 1fr; }
-  html[data-theme="glass"] .page-intro { padding: 44px 0 8px; }
-  html[data-theme="glass"] :is(.card, .note-item, .book-item, .work-item, .book-group, .contact-card) { padding: 22px; border-radius: 20px; }
 }
 
 @media (max-width: 740px) {
@@ -320,34 +173,17 @@ html[data-theme="glass"] .btn:active { transform: translateY(1px); }
   html[data-theme="glass"] .nav a { padding-inline: min(1.4vw, 10px); }
 }
 
-@media (max-width: 640px) {
-  html[data-theme="glass"] .hero { padding-top: 38px; }
-}
-
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html[data-theme="glass"] .site-header,
-  html[data-theme="glass"] .btn.ghost { background: #f6f9fe; }
-}
-
 @media (prefers-reduced-transparency: reduce) {
-  html[data-theme="glass"] :is(.site-header, .card, .note-item, .book-item, .work-item, .book-group, .contact-card, .btn.ghost) {
+  html[data-theme="glass"] {
+    --ink-soft: #f8faff;
+  }
+  html[data-theme="glass"] .site-header {
     background: #f8faff;
-    -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
-  html[data-theme="glass"] .hero::after { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .theme-switch button,
-  .lang-switch,
-  html[data-theme="glass"] :is(.btn, .card, .nav a) { transition: none; }
-  html[data-theme="glass"] :is(.btn:hover, .btn:active, .card:hover) { transform: none; }
+  .skip-link, .nav a { transition: none; }
 }
-
-html:lang(en) :is(.lede, .card p, .work-item p, .timeline-item p, .prose, .note-item p, .book-row-note, .project-body p, .project-group-note) { line-height: 1.65; }
-
-html[data-theme="glass"] .project-group-h h2 { font-weight: 650; letter-spacing: -0.03em; }
-html[data-theme="glass"] .project-stats { border-top-color: rgba(63, 89, 130, 0.18); }
-html[data-theme="glass"] .project-row { border-color: rgba(63, 89, 130, 0.16); }

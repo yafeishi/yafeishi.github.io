@@ -37,6 +37,7 @@ export default function Page() {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
+          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">贴图笔记 · 2026-12-10</p>
           <div>
             <p className="kicker">Hermes 1.0</p>
@@ -44,6 +45,7 @@ export default function Page() {
             <p className="lede">
               今晚在家里 Mac Mini 上，把 Hermes 从 v0.23.6 升到了 v1.0.0。22:53 开始，23:03 脚本正常退出，微信和飞书都重新连上了。
             </p>
+            <a className="note-jump" href="#text">直达正文 ↓</a>
           </div>
         </section>
 
@@ -62,7 +64,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="shell section">
+        <section className="shell section" id="text">
           <div className="section-head">
             <h2>正文</h2>
             <Link className="btn ghost" href="/">返回主页</Link>

@@ -40,6 +40,7 @@ export default function Page() {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
+          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">贴图笔记 · 2026-12-14</p>
           <div>
             <p className="kicker">DeepSeek 更新</p>
@@ -47,6 +48,7 @@ export default function Page() {
             <p className="lede">
               DeepSeek V4.1 Flash 升到 1214 版，网页端、APP、API 一起换；调用方式和价格不变，电脑操作重点强化。
             </p>
+            <a className="note-jump" href="#text">直达正文 ↓</a>
           </div>
         </section>
 
@@ -65,7 +67,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="shell section">
+        <section className="shell section" id="text">
           <div className="section-head">
             <h2>正文</h2>
             <Link className="btn ghost" href="/">返回主页</Link>

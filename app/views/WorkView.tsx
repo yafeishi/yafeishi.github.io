@@ -1,9 +1,30 @@
 import Link from "next/link";
+import { PageIntro } from "../components/PageIntro";
 import { Header } from "../components/Header";
 import { books } from "../content/books";
 import { localePath, type Lang } from "../i18n";
 
+const sections = {
+  data: {
+    zh: "金融与数据库",
+    en: "Databases & financial systems",
+  },
+  agents: {
+    zh: "企业 AI 与 Agent",
+    en: "Enterprise AI & agents",
+  },
+  tools: {
+    zh: "工具与产品原型",
+    en: "Tools & prototypes",
+  },
+  sharing: {
+    zh: "分享与记录",
+    en: "Talks & writing",
+  },
+};
+
 type Work = {
+  group: keyof typeof sections;
   year: string;
   tag: string;
   href?: string;
@@ -13,6 +34,7 @@ type Work = {
 
 const works: Work[] = [
   {
+    group: "tools",
     year: "2026",
     tag: "Video / Node.js",
     href: "https://github.com/yafeishi/video-maker",
@@ -28,6 +50,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "tools",
     year: "2026",
     tag: "Herdr / Plugin",
     href: "https://github.com/yafeishi/herdr-session-history",
@@ -43,6 +66,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "agents",
     year: "2026",
     tag: "AI / Memory",
     zh: {
@@ -57,6 +81,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "agents",
     year: "2026",
     tag: "AI Transformation",
     zh: {
@@ -71,6 +96,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "agents",
     year: "2026",
     tag: "Agent / Eval",
     zh: {
@@ -85,6 +111,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "tools",
     year: "2026",
     tag: "AI Coding / macOS",
     zh: {
@@ -99,6 +126,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "tools",
     year: "2026",
     tag: "Web / Next.js",
     href: "https://github.com/yafeishi/yafeishi.github.io",
@@ -113,6 +141,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "data",
     year: "2022—",
     tag: "Data / Database",
     zh: {
@@ -127,6 +156,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "data",
     year: "2016—2021",
     tag: "Product",
     zh: {
@@ -140,6 +170,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "sharing",
     year: "2018—2020",
     tag: "Talk",
     zh: {
@@ -153,6 +184,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "data",
     year: "2011—2016",
     tag: "DBA",
     zh: {
@@ -166,6 +198,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "data",
     year: "2020",
     tag: "Writing",
     zh: {
@@ -179,6 +212,7 @@ const works: Work[] = [
     },
   },
   {
+    group: "sharing",
     year: "2022—",
     tag: "Notes",
     href: "/books",
@@ -195,8 +229,16 @@ const works: Work[] = [
 ];
 
 const intro = {
-  zh: { title: "实践与痕迹" },
-  en: { title: "Work & traces" },
+  zh: {
+    label: "实践 · Selected work",
+    title: "从方案到上线",
+    lede: "做金融数据库迁移时，我要先想清楚：怎么验证数据一致，出问题怎么切回去？今天做企业 AI，我也先问：Agent 可以做什么，谁来验收，做错了怎么办？",
+  },
+  en: {
+    label: "Selected work",
+    title: "From plan to production",
+    lede: "In financial database migrations, I ask how we’ll verify the data and roll back if needed. I bring the same discipline to AI: what may the agent do, who checks the result, and how do we recover from a mistake?",
+  },
 };
 
 export function WorkView({ lang }: { lang: Lang }) {
@@ -204,39 +246,32 @@ export function WorkView({ lang }: { lang: Lang }) {
     <>
       <Header lang={lang} current="/work" />
       <main id="main" className="shell">
-        <section className="page-intro">
-          <p className="kicker">Selected Practice</p>
-          <h1>{intro[lang].title}</h1>
-        </section>
-        <section className="section">
-          <div className="work-list">
-            {works.map((work) => {
-              const text = work[lang];
-              return (
-                <article className="work-item" key={work.zh.title}>
-                  <p className="work-year">{work.year}</p>
-                  <div>
-                    <h3>
-                      {work.href ? (
-                        work.href.startsWith("http") ? (
-                          <a href={work.href} target="_blank" rel="noreferrer">
-                            {text.title}
-                          </a>
-                        ) : (
-                          <Link href={localePath(lang, work.href as "/books")}>{text.title}</Link>
-                        )
-                      ) : (
-                        text.title
-                      )}
-                    </h3>
-                    <p>{text.summary}</p>
-                  </div>
-                  <p className="work-tag">{work.tag}</p>
+        <PageIntro page="work" copy={intro[lang]} />
+        <nav className="filters" aria-label={lang === "zh" ? "实践目录" : "Work topics"}>
+          {Object.entries(sections).map(([id, title]) => (
+            <a href={`#${id}`} key={id}>{title[lang]} ↓</a>
+          ))}
+        </nav>
+        {Object.entries(sections).map(([id, title]) => (
+          <section className="work-group section" key={id} id={id}>
+            <h2>{title[lang]}</h2>
+            <div>
+              {works.filter((work) => work.group === id).map((work) => (
+                <article className="case" key={work.zh.title}>
+                  <p className="case-meta">{work.year} <span>{work.tag}</span></p>
+                  <h3>
+                    {work.href === "/books" ? (
+                      <Link href={localePath(lang, "/books")}>{work[lang].title} →</Link>
+                    ) : work.href ? (
+                      <a href={work.href} target="_blank" rel="noreferrer">{work[lang].title} ↗</a>
+                    ) : work[lang].title}
+                  </h3>
+                  <p>{work[lang].summary}</p>
                 </article>
-              );
-            })}
-          </div>
-        </section>
+              ))}
+            </div>
+          </section>
+        ))}
       </main>
     </>
   );

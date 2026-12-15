@@ -21,24 +21,22 @@ export function BooksCatalog({ lang }: { lang: Lang }) {
 
   return (
     <>
-      <div className="book-filters" role="tablist" aria-label={t.filters}>
+      <div className="filters" role="group" aria-label={t.filters}>
         {[ALL, ...BOOK_CATS].map((name) => (
           <button
             key={name}
             type="button"
-            role="tab"
-            aria-selected={cat === name}
-            className={cat === name ? "book-filter active" : "book-filter"}
+            aria-pressed={cat === name}
             onClick={() => setCat(name)}
           >
             {catLabel(name)}
           </button>
         ))}
       </div>
-      <p className="book-count">{t.count(count)}</p>
+      <p className="sr-only" aria-live="polite">{t.count(count)}</p>
       {groups.map((group) => (
-        <section className="book-group" key={group.cat}>
-          <h2>{catLabel(group.cat)}</h2>
+        <section className="book-group section" key={group.cat}>
+          <h2>{catLabel(group.cat)} <span>{t.count(group.items.length)}</span></h2>
           <div>
             {group.items.map((book) => {
               const text = lang === "en" ? book.en : book;
@@ -58,7 +56,7 @@ export function BooksCatalog({ lang }: { lang: Lang }) {
                     <p className="book-row-author">
                       {text.author}
                       <a className="book-douban" href={book.douban} target="_blank" rel="noopener noreferrer">
-                        {t.douban}
+                        {t.douban} ↗
                       </a>
                     </p>
                     <p className="book-row-note">{text.note}</p>

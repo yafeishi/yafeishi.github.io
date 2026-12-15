@@ -55,6 +55,7 @@ export default function Page() {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
+          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">选型笔记 · 2026-10-27</p>
           <div>
             <p className="kicker">OpenAI / GPT-6</p>

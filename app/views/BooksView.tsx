@@ -1,16 +1,19 @@
 import { BooksCatalog } from "../components/BooksCatalog";
 import { books } from "../content/books";
 import { Header } from "../components/Header";
+import { PageIntro } from "../components/PageIntro";
 import type { Lang } from "../i18n";
 
 const intro = {
   zh: {
-    title: "书单",
-    lede: `从笔记库里列出来的 ${books.length} 本。推荐语是读书笔记的摘要，书名和「豆瓣」链到豆瓣条目。`,
+    label: "书单 · Reading list",
+    title: "我的书架",
+    lede: `调优先看证据，再改参数。跑步先学会慢下来，再谈速度。这 ${books.length} 本书里，我记下的是下次遇到问题时，还能用得上的判断。`,
   },
   en: {
-    title: "Reading list",
-    lede: `${books.length} books from my notes. Each blurb sums up what I took away; titles link to Douban, China's main book site, with the original Chinese title alongside.`,
+    label: "Reading list",
+    title: "My bookshelf",
+    lede: `Check the evidence before tuning a database. Learn to run slowly before chasing speed. These notes on ${books.length} books capture ideas I can put to work the next time I face a problem.`,
   },
 };
 
@@ -19,14 +22,8 @@ export function BooksView({ lang }: { lang: Lang }) {
     <>
       <Header lang={lang} current="/books" />
       <main id="main" className="shell">
-        <section className="page-intro">
-          <p className="kicker">Reading List</p>
-          <h1>{intro[lang].title}</h1>
-          <p className="lede">{intro[lang].lede}</p>
-        </section>
-        <section className="section">
-          <BooksCatalog lang={lang} />
-        </section>
+        <PageIntro page="books" copy={intro[lang]} />
+        <BooksCatalog lang={lang} />
       </main>
     </>
   );

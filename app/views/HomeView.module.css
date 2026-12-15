@@ -1,22 +1,5 @@
-:global(html[data-theme="classic"] body):has(.home) {
-  --ink: #0b0e12;
-  --paper: #f7f4ec;
-  --paper-dim: #b5b9bf;
-  --gold: #e9be80;
-  background: var(--ink);
-}
-
-:global(html[data-theme="classic"] body):has(.home)::before {
-  opacity: .035;
-}
-
-:global(html[data-theme="classic"] body):has(.home) :global(.site-header) {
-  background: rgb(11 14 18 / 88%);
-}
-
 .home {
   --surface: #11161c;
-  --button-text: #18120c;
   padding-inline: max(4%, (100% - 1120px) / 2);
   overflow-x: clip;
 }
@@ -239,6 +222,7 @@
 }
 
 .project p,
+.noteIntro,
 .articles :global(.work-item) p {
   font-size: .9375rem;
   line-height: 1.8;
@@ -246,9 +230,14 @@
 }
 
 /* Preserve content-publisher's markup; adapt the feed here instead. */
+.noteIntro {
+  margin: -8px 0 16px;
+}
+
 .home .articles :global(.work-item) {
+  position: relative;
   display: grid;
-  grid-template-columns: 100px 1fr;
+  grid-template-columns: 100px minmax(0, 1fr) auto;
   align-items: baseline;
   gap: 16px;
   border: 0;
@@ -261,6 +250,23 @@
 
 .home .articles :global(.work-item) h3 {
   font: 500 1.15rem/1.55 var(--font-sans);
+  margin-bottom: 6px;
+}
+
+.articles h3 a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.articles :global(.work-item)::after {
+  content: "→";
+  color: var(--gold);
+  font-size: 1.25rem;
+}
+
+.articles :global(.work-item):hover h3 {
+  color: var(--gold);
 }
 
 .home .articles :global(.work-year) {
@@ -310,7 +316,6 @@
 
 :global(html[data-theme="glass"]) .home {
   --surface: #f9fbff;
-  --button-text: white;
 }
 
 :global(html[data-theme="glass"]) .vista {
@@ -385,6 +390,7 @@
   .project > svg { margin-inline: -20px; width: calc(100% + 40px); }
   .project h3 { margin: 4px 0 8px; font-size: 1.25rem; }
   .home .articles :global(.work-item) { grid-template-columns: 1fr; gap: 8px; padding-block: 18px; }
+  .articles :global(.work-item)::after { position: absolute; top: 11px; right: 0; }
   .book, .job { font-size: .9375rem; gap: 10px; }
   .job span { flex-basis: 86px; }
 }

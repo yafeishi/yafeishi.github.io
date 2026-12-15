@@ -6,7 +6,6 @@ export function ProjectMeta({ project, lang }: { project: PublicProject; lang: L
   return (
     <p className="work-meta">
       <time dateTime={project.pushedAt}>{updated}</time>
-      {project.stars > 0 ? <span>★ {project.stars}</span> : null}
     </p>
   );
 }

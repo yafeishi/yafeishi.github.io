@@ -37,6 +37,7 @@ export default function Page() {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
+          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">调研笔记 · 2026-10-14</p>
           <div>
             <p className="kicker">Agent Browser / ego (lite)</p>
