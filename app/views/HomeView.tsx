@@ -121,6 +121,16 @@ export function HomeView({ lang }: { lang: Lang }) {
             <div className={styles.articles}>
               {/* content-publisher:latest-notes:start */}
               {/* content-publisher:latest-notes-data:W3sic2x1ZyI6IndvcmtidWRkeS1hY2FkZW15IiwiZGF0ZSI6IjIwMjYtMTItMTQiLCJ0aXRsZSI6IldvcmtCdWRkeSDlrpjmlrnor77nqIvpg73mnInllaUiLCJzdW1tYXJ5IjoiV29ya0J1ZGR5IOWumOaWueWtpuS5oOS4reW/gyBCdWRkeSDlrabpmaLvvIzjgIzlhajpg6jlrabkuaDotYTmupDjgI3ph4zkuIDlhbEgMzIzIOadoe+8jOWumOaWueeyvumAieaYr+OAjFdvcmtCdWRkeSDlhaXpl6jnrKzkuIDor77jgI3jgIIiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJlZ28tbGl0ZS1kYWlseSIsImRhdGUiOiIyMDI2LTEyLTEwIiwidGl0bGUiOiJFZ28gTGl0ZSDnlKjotbfmnaXvvIzlhbblrp7mjLrmlrnkvr8iLCJzdW1tYXJ5Ijoi5a626YeMIE1hYyBNaW5pIOS4iuS4gOebtOW8gOedgCBFZ28gTGl0ZeOAguS4pOS4quaKlumfs+WPt+WQhOeUqOS4gOS4qiBwcm9maWxlIOWQjOaXtueZu+edgO+8jGFnZW50IOS5n+iDveaOpeedgOeUqOW3sue7j+eZu+WlveeahOeKtuaAgeOAgiIsImtpY2tlciI6IueslOiusCJ9LHsic2x1ZyI6Imhlcm1lcy0xLTAiLCJkYXRlIjoiMjAyNi0xMi0xMCIsInRpdGxlIjoi5LuK5pma5oqK5a626YeM55qEIEhlcm1lcyDljYfliLDkuoYgMS4wIiwic3VtbWFyeSI6IuS7iuaZmuWcqOWutumHjCBNYWMgTWluaSDkuIrvvIzmioogSGVybWVzIOS7jiB2MC4yMy42IOWNh+WIsOS6hiB2MS4wLjDjgIIyMjo1MyDlvIDlp4vvvIzlhYjlgZrkuoblpIfku73vvIzlpIfku73mlofku7YgNjUxTeOAguS4remXtOWug+WcqOetiSB0ZWFtbGVhZCDnmoTkuIDmnaHigKYiLCJraWNrZXIiOiLnrJTorrAifSx7InNsdWciOiJjaGF0Z3B0LWRvdCIsImRhdGUiOiIyMDI2LTEyLTA1IiwidGl0bGUiOiJDaGF0R1BUIERvdCDkupHnlLXohJHlrp7mtYvvvJrog73ot5Hku4DkuYjvvJ8iLCJzdW1tYXJ5Ijoi5oiR6K6pIENoYXRHUFQgRG90IOWcqOWug+iHquW3seeahOS6keeUteiEkeS4iui3keS6huS4gOi9ruefrea1i+OAguiDveS4jeiDveWGmeS7o+eggeWPquaYr+esrOS4gOmXru+8jOaIkeabtOaDs+efpemBk++8muaLv+adpee8luivkeOAgei3keWNlea1i+OAgeWkjeeOsOaVsOaNruW6k+ihjOS4uu+8jOWkn+S4jeWkn+eUqO+8nyIsImtpY2tlciI6IueslOiusCJ9XQ== */}
+              <article className="work-item" data-publisher-slug="skydive-1215">
+                <p className="work-year">{"2026-12"}</p>
+                <div>
+                  <h3>
+                    <Link href="/notes/skydive-1215">{"开口就做，又快又准"}</Link>
+                  </h3>
+                  <p>{"OpenAI 发布 Skydive：开口或打字，它看着桌面替你点、替你打字。反应速度默认档 17 倍，做完一个桌面任务快了 5 倍多。"}</p>
+                </div>
+                <p className="work-tag">{"笔记"}</p>
+              </article>
               <article className="work-item" data-publisher-slug="deepseek-flash-1214">
                 <p className="work-year">{"2026-12"}</p>
                 <div>
