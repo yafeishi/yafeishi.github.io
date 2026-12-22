@@ -154,7 +154,6 @@ export function PublishedNote({ note }: { note: PublishedNoteData }) {
       <Header lang="zh" current="/" />
       <main id="main">
         <section className="shell hero">
-          <Link className="notes-back" href="/#notes">← 全部笔记</Link>
           <p className="hero-spine">调研笔记 · {note.date}</p>
           <div>
             <p className="kicker">{note.kicker}</p>
