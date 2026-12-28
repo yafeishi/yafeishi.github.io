@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PublishedNote, type PublishedNoteData } from "../../../components/PublishedNote";
 
 const note = {
+  "layout": "gallery",
   "title": "Hermes Guard 防空转实测",
   "description": "长期运行的 Personal Agent，除了任务执行能力，还有一个经常被忽视的问题：当上下文反复逼近上限时，如何避免无效压缩？",
   "canonical": "https://danghb.cn/notes/hermes-guard/",

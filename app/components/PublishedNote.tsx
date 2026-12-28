@@ -1,7 +1,9 @@
-// content-publisher:published-note
+// Site-owned renderer. Keep this component when publishing new notes.
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { Header } from "./Header";
+import { NoteGallery } from "./NoteGallery";
+import { getGalleryImages } from "./note-layout";
 
 export type PublishedInline =
   | { type: "text"; text: string }
@@ -29,6 +31,7 @@ export type PublishedNoteData = {
   lede: string;
   credit: string;
   blocks: PublishedBlock[];
+  layout?: "article" | "gallery";
 };
 
 function InlineText({ inlines }: { inlines: PublishedInline[] }) {
@@ -63,14 +66,17 @@ function InlineText({ inlines }: { inlines: PublishedInline[] }) {
 }
 
 export function PublishedNote({ note }: { note: PublishedNoteData }) {
+  const images = getGalleryImages(note);
+  const isGallery = images.length > 0;
+  const blocks = isGallery ? note.blocks.filter(block => block.type !== "img") : note.blocks;
   const nodes: ReactNode[] = [];
   let index = 0;
-  while (index < note.blocks.length) {
-    const block = note.blocks[index];
+  while (index < blocks.length) {
+    const block = blocks[index];
     if (block.type === "li") {
       const items: Array<PublishedBlock & { type: "li" }> = [];
-      while (index < note.blocks.length && note.blocks[index].type === "li") {
-        items.push(note.blocks[index] as PublishedBlock & { type: "li" });
+      while (index < blocks.length && blocks[index].type === "li") {
+        items.push(blocks[index] as PublishedBlock & { type: "li" });
         index += 1;
       }
       nodes.push(
@@ -147,6 +153,31 @@ export function PublishedNote({ note }: { note: PublishedNoteData }) {
       );
     }
     index += 1;
+  }
+
+  if (isGallery) {
+    return (
+      <>
+        <Header lang="zh" current="/" />
+        <main id="main" className="photo-note-page">
+          <div className="shell photo-note-shell">
+            <nav className="photo-note-breadcrumb" aria-label="阅读导航">
+              <Link href="/">‹ 返回主页</Link>
+              <span>图文笔记 · {note.date}</span>
+            </nav>
+            <article className="photo-note-card">
+              <NoteGallery images={images} />
+              <div className="photo-note-copy">
+                <div className="photo-note-meta"><span>{note.kicker}</span><span>{images.length} 张配图</span></div>
+                <h1>{note.title}</h1>
+                <div className="prose photo-note-prose">{nodes}</div>
+                <p className="source-line">{note.credit}</p>
+              </div>
+            </article>
+          </div>
+        </main>
+      </>
+    );
   }
 
   return (

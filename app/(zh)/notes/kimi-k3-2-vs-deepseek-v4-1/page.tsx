@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PublishedNote, type PublishedNoteData } from "../../../components/PublishedNote";
 
 const note = {
+  "layout": "gallery",
   "title": "Kimi K3.2 vs DeepSeek V4.1 实测",
   "description": "Kimi K3.2 Flash 刚发布，我拿它和 DeepSeek V4.1 Flash 在本机网关跑了一遍：52 道题，覆盖日常使用、Hermes 助手、办公文档三类场景。",
   "canonical": "https://danghb.cn/notes/kimi-k3-2-vs-deepseek-v4-1/",
